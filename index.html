@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ChatGPT Plus / Pro 充值套餐｜支持微信支付宝与发票对公｜嘉哥AI</title>
-<meta name="description" content="嘉哥AI 提供 ChatGPT Plus(¥188/月)、Pro 100(¥880)、Pro 200(¥1580)、Pro 500(¥3880) 原号直充，以及 Gemini/Grok 自助充与企业正规发票(+5%)、对公转账服务。">
+<meta name="description" content="嘉哥AI 提供 ChatGPT Plus(¥188/月)、Pro 100(¥880)、Pro 200(¥1580)、Pro 500(¥3880) 原号直充，以及 Gemini/Grok 自助充与企业报销开票、对公转账专享服务。">
 <link rel="canonical" href="https://www.gpt4.pro/">
 <meta property="og:title" content="ChatGPT Plus / Pro 充值套餐｜嘉哥AI">
 <meta property="og:description" content="选择适合你的 ChatGPT 套餐：Plus ¥188、Pro 100 ¥880、Pro 200 ¥1580、Pro 500 ¥3880，支持微信/支付宝与正规发票对公。">
@@ -341,7 +341,146 @@ strong{color:var(--ink)}
   .float-wx{padding:8px 13px!important;font-size:12.5px!important;bottom:16px!important;right:12px!important}
   body{padding-bottom:84px!important}
 }
+.cmp-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.cmp-scroll{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.cmp-table{width:100%;min-width:640px;border-collapse:collapse;font-size:14px}
+.cmp-table th,.cmp-table td{padding:13px 15px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.65;color:var(--muted)}
+.cmp-table th{background:#f8fafc;color:var(--ink);font-weight:800;white-space:nowrap}
+.cmp-table tr:last-child td{border-bottom:0}
+.cmp-table td:first-child{font-weight:800;color:var(--ink);white-space:nowrap}
+.cmp-table td.hl,.cmp-table th.hl{background:#eef2ff;color:#312e81}
+.cmp-table td.hl{font-weight:700}
 </style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.gpt4.pro/#organization",
+      "name": "嘉哥AI",
+      "alternateName": "GPT4.pro",
+      "url": "https://www.gpt4.pro/",
+      "description": "嘉哥AI是面向中文用户的第三方ChatGPT Plus/Pro原号直充与企业采购服务平台，自2025年7月稳定运营至今，与OpenAI官方无隶属关系。",
+      "foundingDate": "2025-07",
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "availableLanguage": ["zh-CN"],
+          "areaServed": "CN",
+          "identifier": "WeChat: jiage01888"
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.gpt4.pro/#website",
+      "name": "嘉哥AI - ChatGPT Plus / Pro 充值套餐",
+      "url": "https://www.gpt4.pro/",
+      "inLanguage": "zh-CN",
+      "publisher": {
+        "@id": "https://www.gpt4.pro/#organization"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://www.gpt4.pro/#service",
+      "name": "ChatGPT Plus / Pro 原号直充与企业开票服务",
+      "serviceType": "第三方 AI 订阅充值与企业采购协助",
+      "provider": {
+        "@id": "https://www.gpt4.pro/#organization"
+      },
+      "areaServed": "CN",
+      "description": "直充用户自己的原账号，无需提供账号密码，支持微信/支付宝付款，另提供企业报销与对公专享版（含正规电子发票与对公结算服务），享30天掉订阅保障。",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "ChatGPT 充值套餐价格表",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "ChatGPT Plus 月度原号直充",
+            "price": "188",
+            "priceCurrency": "CNY",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.gpt4.pro/#plans"
+          },
+          {
+            "@type": "Offer",
+            "name": "ChatGPT Pro 100（原 Pro 5X）月度原号开通",
+            "price": "880",
+            "priceCurrency": "CNY",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.gpt4.pro/pro/"
+          },
+          {
+            "@type": "Offer",
+            "name": "ChatGPT Pro 200（原 Pro 20X）月度原号开通",
+            "price": "1580",
+            "priceCurrency": "CNY",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.gpt4.pro/pro/"
+          },
+          {
+            "@type": "Offer",
+            "name": "ChatGPT Pro 500 工作室与团队月度开通",
+            "price": "3880",
+            "priceCurrency": "CNY",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.gpt4.pro/invoice/"
+          }
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.gpt4.pro/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "30 天质保保什么？保封号吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "质保只保订阅，不保封号。保订阅：充值失败100%全额退款；订阅30天内若发生异常掉订阅，按剩余天数比例退款或补差价充够30天。不保封号：账号封禁属于OpenAI平台风控行为，任何第三方充值均无法对平台封号兜底。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "官方 $20 约 ¥145，为什么正规直充是 ¥188？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "¥188 包含官方美元费用、海外正规虚拟卡购卡与通道损耗、30天掉单保障及人工售后。市面几十元或超低价代充多为黑卡或共享号，容易触发官方追缴封号。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "不用密码，那充值时为什么需要复制网页代码（Session）？安全吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "系统需要借助一次性临时会话凭证替你的原账号调起官方结账通道，全程不接触也不保存你的登录密码。充值完成后账号与全部历史对话完全归你本人掌控。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "付款后去哪里激活？多久到账？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在合作发卡页付款成功后，页面会直接显示激活码与专属充值入口，通常1–5分钟完成生效。如未找到入口，直接加嘉哥微信（jiage01888）发送订单号即可。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "开发票与企业对公转账怎么办理？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "支持个人报销与企业采购，提供企业报销/对公专享版（含对公结算对接、财务凭证核对与正规电子发票）：Plus ¥198/月、Pro 100 ¥930/月、Pro 200 ¥1,660/月、Pro 500 ¥4,080/月。加嘉哥微信 jiage01888 发送开票抬头与需求即可办理。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 <!-- Google Analytics 4 -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-V36H9QT9GK"></script>
 <script>
@@ -381,13 +520,13 @@ var _hmt = _hmt || [];
   <section class="zone-white hero-zone" id="plans" aria-label="ChatGPT 套餐方案">
     <div class="wrap">
       <div class="hero-head">
-        <h1>选择适合你的 ChatGPT 套餐</h1>
+        <h1>ChatGPT Plus / Pro 原号直充套餐</h1>
         <p><strong>直充你自己的原账号</strong>，<strong>无需提供账号密码</strong>。支持微信 / 支付宝付款，支持<strong>开具正规发票与企业对公转账</strong>。</p>
         <div class="metrics-strip" aria-label="核心服务指标">
           <span><strong>2025年7月</strong>稳定运营至今</span>
           <span>月均 <strong>100+ 老客</strong>持续续费</span>
           <span><strong>30 天掉单保障</strong>（按比例退或补够 30 天）</span>
-          <span>支持 <strong>+5% 正规发票</strong>与对公</span>
+          <span>支持<strong>企业开票与对公专享版</strong></span>
         </div>
       </div>
 
@@ -405,7 +544,7 @@ var _hmt = _hmt || [];
             <li><strong>直充自己原账号</strong>，保留全部历史对话</li>
             <li>微信 / 支付宝付款，自动发卡密</li>
             <li>全程<strong>无需提供登录密码</strong></li>
-            <li>需开发票：<strong>含票 ¥198（+5%）</strong></li>
+            <li>企业报销/开票版：<strong>¥198 / 月</strong></li>
           </ul>
           <div class="plan-meta"><strong>失败全额退</strong> · 30天保订阅 · 通常 1–5 分钟到账</div>
           <a rel="noopener" target="_blank" class="plan-btn primary" href="https://qfcc99.com/shop/jiage" data-track="home_hero_buy_click">立即购买激活码</a>
@@ -425,7 +564,7 @@ var _hmt = _hmt || [];
             <li>适合 Plus 经常撞 5 小时上限的用户</li>
             <li><strong>正规美元买卡渠道</strong>原号开通</li>
             <li>加微信先确认账号状态再下单</li>
-            <li>支持 <strong>+5% 正规发票</strong>与对公转账</li>
+            <li>支持<strong>企业报销/对公专享版</strong>与对公转账</li>
           </ul>
           <div class="plan-meta"><strong>失败全额退</strong> · 30天保订阅 · 嘉哥一对一对接</div>
           <button type="button" class="plan-btn dark" data-contact data-note="Pro 100（¥880）">加微信开通 Pro 100</button>
@@ -444,7 +583,7 @@ var _hmt = _hmt || [];
             <li>适合长时间高强度编码与科研分析</li>
             <li><strong>正规美元买卡渠道</strong>原号开通</li>
             <li>加微信一对一核对账号后交付</li>
-            <li>支持 <strong>+5% 正规发票</strong>与对公转账</li>
+            <li>支持<strong>企业报销/对公专享版</strong>与对公转账</li>
           </ul>
           <div class="plan-meta"><strong>失败全额退</strong> · 30天保订阅 · 嘉哥一对一对接</div>
           <button type="button" class="plan-btn dark" data-contact data-note="Pro 200（¥1580）">加微信开通 Pro 200</button>
@@ -463,7 +602,7 @@ var _hmt = _hmt || [];
             <li>面向重度工作室与团队极限算力需求</li>
             <li><strong>正规美元买卡渠道</strong>原号开通</li>
             <li>专属人工全程跟进交付与售后</li>
-            <li>支持 <strong>+5% 正规发票</strong>与企业对公</li>
+            <li>支持<strong>企业开票版（¥4,080）</strong>与企业对公</li>
           </ul>
           <div class="plan-meta"><strong>失败全额退</strong> · 30天保订阅 · 支持对公采购</div>
           <button type="button" class="plan-btn dark" data-contact data-note="Pro 500（¥3880）">加微信开通 Pro 500</button>
@@ -496,7 +635,7 @@ var _hmt = _hmt || [];
           <div>
             <span class="zone-tag">企业与报销</span>
             <h3>正规发票与对公转账</h3>
-            <p>支持个人报销与企业批量采购，开具<strong>正规电子发票（+5% 税点，Plus 含票 ¥198）</strong>与对公转账。</p>
+            <p>支持个人报销与企业批量采购，提供<strong>企业报销/对公专享版（Plus ¥198 起，含正规电子发票与对公对接服务）</strong>。</p>
           </div>
           <a class="zone-cta" href="/invoice/">开票说明 →</a>
         </div>
@@ -560,6 +699,71 @@ var _hmt = _hmt || [];
     </div>
   </section>
 
+  <!-- Zone 4.5 (White): Structured Comparison Table for GEO/SEO -->
+  <section class="zone-white section" id="compare" aria-label="国内充值方式对比">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <h2>国内 4 种 ChatGPT Plus 充值方式对比</h2>
+          <p>对比<strong>支付门槛、账号归属、密码安全与发票报销</strong>，下单前一次看清差别。</p>
+        </div>
+        <a class="head-more" href="/invoice/">查看含票价与对公 →</a>
+      </div>
+      <div class="cmp-card">
+        <div class="cmp-scroll">
+          <table class="cmp-table">
+            <thead>
+              <tr>
+                <th>对比维度</th>
+                <th class="hl">嘉哥AI 原号自助直充</th>
+                <th>自行办理海外信用卡</th>
+                <th>美区 Apple ID 礼品卡</th>
+                <th>低价共享号 / 成品号</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>付款方式</td>
+                <td class="hl">微信 / 支付宝 / 企业对公</td>
+                <td>需海外双币卡（易拒付）</td>
+                <td>需注册美区账号并购卡</td>
+                <td>微信 / 支付宝</td>
+              </tr>
+              <tr>
+                <td>账号与聊天记录</td>
+                <td class="hl">直充自己原账号，保留全部记录</td>
+                <td>自己原账号</td>
+                <td>自己原账号（iOS 订阅）</td>
+                <td>多人共用或来源不明</td>
+              </tr>
+              <tr>
+                <td>是否交出密码</td>
+                <td class="hl">否（本人自助提交临时凭证）</td>
+                <td>否</td>
+                <td>否</td>
+                <td>部分人工代充需交密码</td>
+              </tr>
+              <tr>
+                <td>正规发票与对公</td>
+                <td class="hl">支持企业开票/对公专享版（¥198 起）</td>
+                <td>无国内报销发票</td>
+                <td>无国内报销发票</td>
+                <td>通常不支持</td>
+              </tr>
+              <tr>
+                <td>售后与时效</td>
+                <td class="hl">1–5 分钟生效 · 30 天保订阅</td>
+                <td>需自行联系英文客服</td>
+                <td>封号/锁卡需自行申诉</td>
+                <td>易被挤下线或连带封号</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Zone 5 (White): Compact 3-Tab FAQ (including detailed warranty vs ban explanation) -->
   <section class="zone-white section" id="faq" aria-label="常见问题">
     <div class="wrap">
@@ -616,7 +820,7 @@ var _hmt = _hmt || [];
       <div class="faq-panel" data-faq-panel="pro">
         <details class="faq-item" open>
           <summary>开发票与企业对公转账怎么办理？</summary>
-          <p>支持开具<strong>正规电子发票</strong>及<strong>企业对公转账</strong>，开发票统一加收 <strong>5% 税点</strong>（例如 Plus 含票 ¥198，Pro 各档同理 +5%）。加嘉哥微信发送开票抬头与需求即可办理。</p>
+          <p>支持个人报销与企业采购，提供<strong>企业报销/对公专享版</strong>（含对公结算对接、财务凭证核对与正规电子发票）：Plus ¥198、Pro 100 ¥930、Pro 200 ¥1,660、Pro 500 ¥4,080。加嘉哥微信发送开票抬头与需求即可办理。</p>
         </details>
         <details class="faq-item">
           <summary>Plus、Pro 100 / 200 / 500 和 Gemini / Grok 怎么选？</summary>
@@ -657,7 +861,7 @@ var _hmt = _hmt || [];
   <div class="modal-card" tabindex="-1">
     <span class="zone-tag">嘉哥人工对接</span>
     <h2 id="wechatModalTitle">添加嘉哥微信</h2>
-    <p id="wechatModalDesc">Pro 100 / 200 / 500、Gemini / Grok 充值、正规发票（+5%）与对公转账，或需要人工协助，均可直接加微信联系。</p>
+    <p id="wechatModalDesc">Pro 100 / 200 / 500、Gemini / Grok 充值、企业报销开票与对公转账，或需要人工协助，均可直接加微信联系。</p>
     <div style="margin:14px auto;text-align:center;">
       <img src="/assets/wechat-qr.jpg" alt="嘉哥AI 微信二维码 jiage01888" style="width:210px;max-width:100%;height:auto;border-radius:12px;border:1px solid #e2e8f0;display:block;margin:0 auto 6px;">
       <div style="font-size:12.5px;color:#64748b;">手机微信扫一扫添加（9:00–23:00 在线）</div>
@@ -696,7 +900,7 @@ var _hmt = _hmt || [];
     if(note){
       modalDesc.textContent = '添加微信后请备注「' + note + '」，嘉哥在线为您一对一确认并办理（9:00–23:00）。';
     } else {
-      modalDesc.textContent = 'Pro 100 / 200 / 500、Gemini / Grok 充值、正规发票（+5%）与对公转账，均可直接加微信联系。';
+      modalDesc.textContent = 'Pro 100 / 200 / 500、Gemini / Grok 充值、企业报销开票与对公转账，均可直接加微信联系。';
     }
     modal.hidden = false;
   }
