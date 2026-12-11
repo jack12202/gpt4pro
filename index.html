@@ -563,10 +563,10 @@ var _hmt = _hmt || [];
           <ul class="plan-features">
             <li>适合 Plus 经常撞 5 小时上限的用户</li>
             <li><strong>正规美元买卡渠道</strong>原号开通</li>
-            <li>加微信先确认账号状态再下单</li>
+            <li><strong>先免费核对账号状态</strong>，确认可充再付款</li>
             <li>支持<strong>企业报销/对公专享版</strong>与对公转账</li>
           </ul>
-          <div class="plan-meta"><strong>失败全额退</strong> · 30天保订阅 · 嘉哥一对一对接</div>
+          <div class="plan-meta"><strong>失败全额退</strong> · 30天保订阅 · 9:00–23:00 通常 5–10 分钟对接</div>
           <button type="button" class="plan-btn dark" data-contact data-note="Pro 100（¥880）">加微信开通 Pro 100</button>
         </article>
 
@@ -582,10 +582,10 @@ var _hmt = _hmt || [];
           <ul class="plan-features">
             <li>适合长时间高强度编码与科研分析</li>
             <li><strong>正规美元买卡渠道</strong>原号开通</li>
-            <li>加微信一对一核对账号后交付</li>
+            <li><strong>先免费核对账号状态</strong>，确认可充再付款</li>
             <li>支持<strong>企业报销/对公专享版</strong>与对公转账</li>
           </ul>
-          <div class="plan-meta"><strong>失败全额退</strong> · 30天保订阅 · 嘉哥一对一对接</div>
+          <div class="plan-meta"><strong>失败全额退</strong> · 30天保订阅 · 9:00–23:00 通常 5–10 分钟对接</div>
           <button type="button" class="plan-btn dark" data-contact data-note="Pro 200（¥1580）">加微信开通 Pro 200</button>
         </article>
 
@@ -604,12 +604,12 @@ var _hmt = _hmt || [];
             <li>专属人工全程跟进交付与售后</li>
             <li>支持<strong>企业开票版（¥4,080）</strong>与企业对公</li>
           </ul>
-          <div class="plan-meta"><strong>失败全额退</strong> · 30天保订阅 · 支持对公采购</div>
+          <div class="plan-meta"><strong>失败全额退</strong> · 30天保订阅 · 9:00–23:00 通常 5–10 分钟对接</div>
           <button type="button" class="plan-btn dark" data-contact data-note="Pro 500（¥3880）">加微信开通 Pro 500</button>
         </article>
       </div>
 
-      <p class="plans-helper">不确定该选 Plus 还是 Pro？<a href="/pro/">1 分钟快速判断 →</a></p>
+      <p class="plans-helper">不确定该选 Plus 还是 Pro？<a href="/pro/">1 分钟快速判断 →</a>　｜　已付款？<a rel="noopener" target="_blank" href="https://qfcc99.com/shop/jiage">进入发卡页查询历史订单 →</a></p>
     </div>
   </section>
 
@@ -840,6 +840,7 @@ var _hmt = _hmt || [];
     </div>
     <div class="footer-links">
       <a href="#plans">ChatGPT 套餐</a>
+      <a rel="noopener" target="_blank" href="https://qfcc99.com/shop/jiage">发卡页查单</a>
       <a href="/pro/">Pro 选型</a>
       <a href="/gemini/">Gemini / Grok</a>
       <a href="/invoice/">企业开票</a>
@@ -861,7 +862,7 @@ var _hmt = _hmt || [];
   <div class="modal-card" tabindex="-1">
     <span class="zone-tag">嘉哥人工对接</span>
     <h2 id="wechatModalTitle">添加嘉哥微信</h2>
-    <p id="wechatModalDesc">Pro 100 / 200 / 500、Gemini / Grok 充值、企业报销开票与对公转账，或需要人工协助，均可直接加微信联系。</p>
+    <p id="wechatModalDesc">不确定账号能否升 Pro 或能否报销？先加微信免费核对账号状态，确认可充再付款（9:00–23:00，通常 5–10 分钟内对接）。</p>
     <div style="margin:14px auto;text-align:center;">
       <img src="/assets/wechat-qr.jpg" alt="嘉哥AI 微信二维码 jiage01888" style="width:210px;max-width:100%;height:auto;border-radius:12px;border:1px solid #e2e8f0;display:block;margin:0 auto 6px;">
       <div style="font-size:12.5px;color:#64748b;">手机微信扫一扫添加（9:00–23:00 在线）</div>
@@ -898,9 +899,9 @@ var _hmt = _hmt || [];
 
   function openModal(note){
     if(note){
-      modalDesc.textContent = '添加微信后请备注「' + note + '」，嘉哥在线为您一对一确认并办理（9:00–23:00）。';
+      modalDesc.textContent = '添加微信后请备注「' + note + '」，先免费帮您核对账号状态与升级/报销路径，确认可充再付款（9:00–23:00，通常 5–10 分钟内对接）。';
     } else {
-      modalDesc.textContent = 'Pro 100 / 200 / 500、Gemini / Grok 充值、企业报销开票与对公转账，均可直接加微信联系。';
+      modalDesc.textContent = '不确定账号能否升 Pro 或能否报销？先加微信免费核对账号状态，确认可充再付款（9:00–23:00，通常 5–10 分钟内对接）。';
     }
     modal.hidden = false;
   }
